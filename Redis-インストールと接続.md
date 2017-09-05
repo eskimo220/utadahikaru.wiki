@@ -1,8 +1,8 @@
 # OSがUbuntuで
 ### ①コマンドでインストール
-`$ sudo apt-get update
+`$ sudo apt-get update`
 
- $ sudo apt-get install redis-server`
+`$ sudo apt-get install redis-server`
 
 ### ②立ち上げ
 `$ redis-server`
