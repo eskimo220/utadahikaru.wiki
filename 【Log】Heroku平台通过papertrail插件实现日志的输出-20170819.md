@@ -3,6 +3,7 @@
 Heroku下实现日志的输出，需要在application.properties中加入如下两行配置语句：
 <br>`logging.level.org.springframework.web=DEBUG`
 <br>`logging.level.com.heroku.mapper=DEBUG`
+
 <br>第一条是在日志内容中输出DEBUG级别的信息。
 第二条是在日志内容中输出SQL文相关的信息。
 与本地环境直接输出日志文件不同的是，Heroku平台上不能生成日志文件，所以日志的查看追踪通过第三方插件Papertrail实现。
