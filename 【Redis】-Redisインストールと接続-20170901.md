@@ -28,14 +28,15 @@ http://www.yiibai.com/redis/redis_quick_guide.html
 							
 	heroku addons:create heroku-redis:hobby-dev -a <appname>	在指定的app下添加redis
 							
-	heroku addons:info <对应的号>   例：soaring-duly-3158	查看创建状态
+	heroku addons:info <对应的号>            例：soaring-duly-3158	   查看创建状态
 							
-	heroku config | grep REDIS		查询URL
+	heroku config | grep REDIS	   	查询URL
 							
 	配置到RUN→run configuration→environment						
 							
 本地							
-	https://github.com/ServiceStack/redis-windows/tree/master/downloads						
+	https://github.com/ServiceStack/redis-windows/tree/master/downloads
+       （http://pan.baidu.com/s/1mig98a0 ）						
 							
 	打开一个 cmd 窗口 使用cd命令切换到 redis目录 运行 redis-server.exe redis.windows.conf 						
 	可以把 redis 的路径加到系统的Path环境变量里， redis.windows.conf 可以省略						
@@ -47,11 +48,12 @@ http://www.yiibai.com/redis/redis_quick_guide.html
 	取出键值对 get myKey   显示abc						
 							
 	将RUN→run configuration→environment的URL改到本地						
-	value格式: redis://h:<密码>@<hostname>:<端口号>	 *代码中有  redisManager.setPassword(uri.getUserInfo().split(":")[1]);，所以密码不能为空	
+	value格式: redis://h:<密码>@<hostname>:<端口号>	 
+        *代码中有  redisManager.setPassword(uri.getUserInfo().split(":")[1]);，所以密码不能为空	
 							
 	设置密码						
-	 redis-cli.exe -h 127.0.0.1 -p 6379     连接服务器						
-	config set requirepass <密码>       设置密码						
-	config get requirepass             查询密码，无权访问						
+	 redis-cli.exe -h 127.0.0.1 -p 6379            连接服务器						
+	config set requirepass <密码>                  设置密码						
+	config get requirepass                         查询密码，无权访问						
 	redis-cli.exe -h 127.0.0.1 -p 6379 -a <密码>   加上密码链接						
-	config get requirepass             查询密码，能看到设置的密码						
+	config get requirepass                         查询密码，能看到设置的密码						
