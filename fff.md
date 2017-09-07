@@ -1,1 +1,1 @@
-![hhh](utadahikaru/tree/master/src/main/resources/public/lang-logo.png)![logo](https://github.com/eskimo220/utadahikaru/tree/master/src/main/resources/public/lang-logo.png)
+(utadahikaru/tree/master/src/main/resources/public/lang-logo.png)[logo](utadahikaru/tree/master/src/main/resources/public/lang-logo.png)
