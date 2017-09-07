@@ -1,0 +1,1 @@
+![logo](https://github.com/eskimo220/utadahikaru/tree/master/src/main/resources/public/lang-logo.png)
