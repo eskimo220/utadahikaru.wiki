@@ -1,0 +1,15 @@
+
+JDBC_DATABASE_URL：jdbc:postgresql://ec2-23-21-184-113.compute-1.amazonaws.com:5432/dar654vm2s39ig?user=hlvozfpbwbcuio&password=00b202eade72e5583fe67d2943af7e52765338c6fedc2ccddb44bc4c7909c799&sslmode=require
+
+DATABASE_URL：postgres://hlvozfpbwbcuio:00b202eade72e5583fe67d2943af7e52765338c6fedc2ccddb44bc4c7909c799@ec2-23-21-184-113.compute-1.amazonaws.com:5432/dar654vm2s39ig
+即：postgres：// username：password @ hostname：port / databasename。
+
+对应填写到命令中：pg_dump --verbose -F c -Z 0 -U username -h hostname -p port -d databasename -W > heroku.dump
+
+例 ：E:\workspace\utadahikaru>pg_dump --verbose -F c -Z 0 -U hlvozfpbwbcuio -h ec2-23-21-184-113.compute-1.amazonaws.com -p 5432 -d dar654vm2s39ig -W > heroku.dump
+
+提示输入密码，找出之前查出来的密码：password：00b202eade72e5583fe67d2943af7e52765338c6fedc2ccddb44bc4c7909c799
+
+DB本地新建数据库
+执行语句导入pull下来的文件：pg_restore --verbose --no-acl --no-owner  -h localhost -p 5432 -d mydb2 < heroku.dump 
+例 ：E:\workspace\utadahikaru>pg_restore --verbose --no-acl --no-owner -h localhost -p 5432 -d 新建数据ku名 < heroku.dump
