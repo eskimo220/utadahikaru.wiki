@@ -1,1 +1,1 @@
-![](https://github.com/eskimo220/utadahikaru/tree/lizhizhong/img/Desert)
+![](https://github.com/eskimo220/utadahikaru/tree/lizhizhong/img/lang-logo)
