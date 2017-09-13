@@ -1,7 +1,7 @@
 # SendGrid安装步骤与命令
 1. $heroku addons:create sendgrid
 2. $heroku config:get SENDGRID_USERNAME and $heroku config:get SENDGRID_PASSWORD获取用户名与密码 
-3. 到达该网址"https://app.sendgrid.com/settings/api_keys"，点击"Create API Key"，默认选中Full Access，
+3. 到达该网址https://app.sendgrid.com/settings/api_keys ，点击Create API Key，默认选中Full Access，
 利用"SENDGRID_USERNAME"与"SENDGRID_PASSWORD"获取"SENDGRID_API_Key".
 4. 命令"heroku config:set SENDGRID_API_KEY=xxxx_api_key_xxxx"更改SENDGRID_API_KEY为刚才获取的KEY
 # SendGrid邮件发送功能于java代码实现
