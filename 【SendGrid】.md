@@ -1,0 +1,31 @@
+# SendGrid安装步骤与命令
+1. $heroku addons:create sendgrid
+2. $heroku config:get SENDGRID_USERNAME and $heroku config:get SENDGRID_PASSWORD获取用户名与密码 
+3. 到达该网址"https://app.sendgrid.com/settings/api_keys"，点击"Create API Key"，默认选中Full Access，
+利用"SENDGRID_USERNAME"与"SENDGRID_PASSWORD"获取"SENDGRID_API_Key".
+4. 命令"heroku config:set SENDGRID_API_KEY=xxxx_api_key_xxxx"更改SENDGRID_API_KEY为刚才获取的KEY
+# SendGrid邮件发送功能于java代码中的实现
+1. 修改配置文件pom.xml,
+添加保存：
+ <pre style='color:#000000;background:#ffffff;'>&lt;dependency>
+   &lt;groupId>com.sendgrid&lt;/groupId>
+   &lt;artifactId>sendgrid-java&lt;/artifactId>
+   &lt;version>4.1.0&lt;/version>
+&lt;/dependency>
+</pre>
+2. 命令$mvn intsall下载sendgrid-java.jar,确认该jar包已存在
+3. 参照添加代码：
+<pre style='color:#000000;background:#ffffff;'>try <span style='color:#800080; '>{</span>
+      SendGrid sg <span style='color:#808030; '>=</span> <span style='color:#800000; font-weight:bold; '>new</span> SendGrid<span style='color:#808030; '>(</span><span style='color:#bb7977; font-weight:bold; '>System</span><span style='color:#808030; '>.</span>getenv<span style='color:#808030; '>(</span><span style='color:#0000e6; '>"SENDGRID_API_KEY"</span><span style='color:#808030; '>)</span><span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+        Request request <span style='color:#808030; '>=</span> <span style='color:#800000; font-weight:bold; '>new</span> Request<span style='color:#808030; '>(</span><span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+        request<span style='color:#808030; '>.</span>setMethod<span style='color:#808030; '>(</span><span style='color:#bb7977; font-weight:bold; '>Method</span><span style='color:#808030; '>.</span>POST<span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+        request<span style='color:#808030; '>.</span>setEndpoint<span style='color:#808030; '>(</span><span style='color:#0000e6; '>"mail/send"</span><span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+        request<span style='color:#808030; '>.</span>setBody<span style='color:#808030; '>(</span><span style='color:#0000e6; '>"{</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>personalizations</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>:[{</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>to</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>:[{</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>email</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>:</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>liuyue_lilu@sina.com</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>}],</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>subject</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>:</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>Hello World from the SendGrid Java Library!</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>}],</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>from</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>:{</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>email</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>:</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>test@example.com</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>},</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>content</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>:[{</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>type</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>:</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>text/plain</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>,</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>value</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>: </span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>Hello, Email!</span><span style='color:#0f69ff; '>\"</span><span style='color:#0000e6; '>}]}"</span><span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+        Response response <span style='color:#808030; '>=</span> sg<span style='color:#808030; '>.</span>api<span style='color:#808030; '>(</span>request<span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+        <span style='color:#bb7977; font-weight:bold; '>System</span><span style='color:#808030; '>.</span>out<span style='color:#808030; '>.</span>println<span style='color:#808030; '>(</span>response<span style='color:#808030; '>.</span>getStatusCode<span style='color:#808030; '>(</span><span style='color:#808030; '>)</span><span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+        <span style='color:#bb7977; font-weight:bold; '>System</span><span style='color:#808030; '>.</span>out<span style='color:#808030; '>.</span>println<span style='color:#808030; '>(</span>response<span style='color:#808030; '>.</span>getBody<span style='color:#808030; '>(</span><span style='color:#808030; '>)</span><span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+        <span style='color:#bb7977; font-weight:bold; '>System</span><span style='color:#808030; '>.</span>out<span style='color:#808030; '>.</span>println<span style='color:#808030; '>(</span>response<span style='color:#808030; '>.</span>getHeaders<span style='color:#808030; '>(</span><span style='color:#808030; '>)</span><span style='color:#808030; '>)</span><span style='color:#800080; '>;</span>
+    <span style='color:#800080; '>}</span> catch (IOException ex) <span style='color:#800080; '>{</span>
+      <span style='color:#800000; font-weight:bold; '>throw</span> ex<span style='color:#800080; '>;</span>
+    <span style='color:#800080; '>}</span>
+</pre>
