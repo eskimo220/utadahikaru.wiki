@@ -8,5 +8,5 @@
 ### 存在的问题：
 1.代码中还没有对二维码内容的筛选，正在解决。
 <br/>2.在pad上面解析出来的网址没有把相应的内容显示在页面上，正在解决。
-<br/></br>资料参考：https://github.com/LazarSoft/jsqrcode
+### 资料参考：<br/>https://github.com/LazarSoft/jsqrcode
 <br/>http://www.cnblogs.com/yisuowushinian/p/5145262.html
