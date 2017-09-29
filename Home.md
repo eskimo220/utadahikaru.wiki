@@ -7,5 +7,5 @@ by lilu
 [【QRCode】Web端实现二维码扫描20170928](https://github.com/eskimo220/utadahikaru/wiki/%E3%80%90QRCode%E3%80%91Web%E7%AB%AF%E5%AE%9E%E7%8E%B0%E4%BA%8C%E7%BB%B4%E7%A0%81%E6%89%AB%E6%8F%8F20170928)
 by lizhizhong
 ### &nbsp; 20170929
-[【 MyBatis自动生成代码】根据数据库生成对应实体类，SQL方法等](https://github.com/eskimo220/utadahikaru/wiki/%E3%80%90SendGrid%E3%80%91heroku%E9%82%AE%E4%BB%B6%E5%8A%9F%E8%83%BD%E2%80%94%E2%80%94%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%85%E4%B8%8Ejava%E4%BB%A3%E7%A0%81%E5%AE%9E%E7%8E%B020170913)
+[【 MyBatis自动生成代码】根据数据库生成对应实体类，SQL方法等](https://github.com/eskimo220/utadahikaru/wiki/%E3%80%90-MyBatis%E8%87%AA%E5%8A%A8%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81%E3%80%91%E6%A0%B9%E6%8D%AE%E6%95%B0%E6%8D%AE%E5%BA%93%E7%94%9F%E6%88%90%E5%AF%B9%E5%BA%94%E5%AE%9E%E4%BD%93%E7%B1%BB%EF%BC%8CSQL%E6%96%B9%E6%B3%95%E7%AD%89)
 by lilu
