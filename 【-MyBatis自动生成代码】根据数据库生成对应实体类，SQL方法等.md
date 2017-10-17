@@ -112,7 +112,8 @@
         <span style='color:#a65700; '>&lt;</span><span style='color:#5f5035; '>jdbcConnection</span> <span style='color:#274796; '>driverClass</span><span style='color:#808030; '>=</span><span style='color:#800000; '>"</span><span style='color:#0000e6; '>org.postgresql.Driver</span><span style='color:#800000; '>"</span>
                         <span style='color:#274796; '>connectionURL</span><span style='color:#808030; '>=</span><span style='color:#800000; '>"</span><span style='color:#0000e6; '>jdbc:postgresql://127.0.0.1:5432/mydb?user=postgres</span><span style='color:#074726; '>&amp;</span><span style='color:#074726; '>amp</span><span style='color:#074726; '>;</span><span style='color:#0000e6; '>password=lilu</span><span style='color:#800000; '>"</span> <span style='color:#a65700; '>/></span>
 </pre>
-# 控制台跳转到自己的工程目录下，使用命令：mvn mybatis-generator:generate
+# 执行方法一、控制台跳转到自己的工程目录下，使用命令：mvn mybatis-generator:generate
+# 执行方法二、在eclipse 中，选择pom.xml文件，击右键先择Run AS——>Maven Build… ——>在Goals框中输入：mybatis-generator:generate
     详细可以参考：http://blog.csdn.net/PL_12345_/article/details/70260069
 # 调整文件位置，entity类里面添加  implements Serializable  及ID<br>
 
