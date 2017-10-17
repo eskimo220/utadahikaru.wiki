@@ -114,6 +114,13 @@
 </pre>
 # 控制台跳转到自己的工程目录下，使用命令：mvn mybatis-generator:generate
     详细可以参考：http://blog.csdn.net/PL_12345_/article/details/70260069
-# 调整文件位置，entity类里面添加  implements Serializable  及ID
+# 调整文件位置，entity类里面添加  implements Serializable  及ID<br>
+
+              <!-- 生成的entity，将自带implements Serializable -->
+		<plugin type="org.mybatis.generator.plugins.SerializablePlugin"></plugin>
+		<commentGenerator>
+			<!-- 是否去除自动生成的注释 true：是 ： false:否 -->
+			<property name="suppressAllComments" value="true" />
+		</commentGenerator>
 
    wiki格式转换参考：https://social.technet.microsoft.com/wiki/zh-cn/contents/articles/9758.wiki.aspx
