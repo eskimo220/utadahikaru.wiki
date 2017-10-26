@@ -16,6 +16,6 @@ by niehongfei
 [【签名】点击按钮弹出签名框,保存成图片,并显示出来](https://github.com/eskimo220/utadahikaru/wiki/%E3%80%90%E7%AD%BE%E5%90%8D%E3%80%91%E7%82%B9%E5%87%BB%E6%8C%89%E9%92%AE%E5%BC%B9%E5%87%BA%E7%AD%BE%E5%90%8D%E6%A1%86,%E4%BF%9D%E5%AD%98%E6%88%90%E5%9B%BE%E7%89%87,%E5%B9%B6%E6%98%BE%E7%A4%BA%E5%87%BA%E6%9D%A5)
 by lilu
 ### &nbsp; 20171009
-[【签名】点击按钮弹出签名框,保存成图片,并显示出来](https://github.com/eskimo220/utadahikaru/wiki/%E3%80%90Spring-validation%E3%80%91%E4%BD%BF%E7%94%A8Sping-validation%E7%94%A8ajax%E4%BC%A0List%E5%80%BC%E6%97%B6%E6%8A%A5%E9%94%99ConstraintViolationException)
+[【Spring validation】使用Sping validation用ajax传List值时报错ConstraintViolationException](https://github.com/eskimo220/utadahikaru/wiki/%E3%80%90Spring-validation%E3%80%91%E4%BD%BF%E7%94%A8Sping-validation%E7%94%A8ajax%E4%BC%A0List%E5%80%BC%E6%97%B6%E6%8A%A5%E9%94%99ConstraintViolationException)
 by niehongfei
 
