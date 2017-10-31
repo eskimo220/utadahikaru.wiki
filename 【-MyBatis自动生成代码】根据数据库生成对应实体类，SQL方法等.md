@@ -123,5 +123,18 @@
 			<!-- 是否去除自动生成的注释 true：是 ： false:否 -->
 			<property name="suppressAllComments" value="true" />
 		</commentGenerator>
+## mybatis-generator 自增长ID 的获取
+### 第一种方式，配置generator:
+generatorconfig.xml文件的末尾添加：<br>
+` <table tableName="u_checkobj" schema="">`<br>
+ `<property value="true" name="useActualColumnNames"/>`<br>
+ `<generatedKey identity="true" sqlStatement=" SELECT currval('u_checkobj_oid_seq') AS oid " column="oid"/>`
+ `</table>`
+然后正常执行即可。
+### 第二种方式，直接修改XXmapper.xml
+在Mapper文件中添加属性“useGeneratedKeys”和“keyProperty” 如:<br>
+ `<insert id="insertSelective" parameterType="EnterpriseCase" useGeneratedKeys="true" keyProperty="oid">  `<br>
+	    `insert into xxx    `<br>
+ `</insert>`
 
    wiki格式转换参考：https://social.technet.microsoft.com/wiki/zh-cn/contents/articles/9758.wiki.aspx
