@@ -18,4 +18,7 @@ by lilu
 ### &nbsp; 20171009
 [【Spring validation】使用Sping validation用ajax传List值时报错ConstraintViolationException](https://github.com/eskimo220/utadahikaru/wiki/%E3%80%90Spring-validation%E3%80%91%E4%BD%BF%E7%94%A8Sping-validation%E7%94%A8ajax%E4%BC%A0List%E5%80%BC%E6%97%B6%E6%8A%A5%E9%94%99ConstraintViolationException)
 by niehongfei
+### &nbsp; 20171009
+[【gitlab】Ubuntu下Gitlab社区版的搭建20171110(https://github.com/eskimo220/utadahikaru/wiki/%E3%80%90Spring-validation%E3%80%91%E4%BD%BF%E7%94%A8Sping-validation%E7%94%A8ajax%E4%BC%A0List%E5%80%BC%E6%97%B6%E6%8A%A5%E9%94%99ConstraintViolationException)
+by niehongfei
 
