@@ -1,3 +1,4 @@
+# gitlab安装
 ## 安装openssh和postfix↓
 
 `sudo apt-get install curl openssh-server ca-certificates postfix`
