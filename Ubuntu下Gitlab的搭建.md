@@ -2,7 +2,7 @@
 
 sudo apt-get install curl openssh-server ca-certificates postfix
 
-## 配置Gitlab
+## 执行官网的脚本
 curl https://packages.gitlab.com/install/repositories/gitlab/gitlab-ce/script.deb.sh | sudo bash
 ## 安装gitlab
 sudo apt-get install gitlab-ce
