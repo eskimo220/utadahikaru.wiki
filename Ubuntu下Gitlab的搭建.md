@@ -11,7 +11,7 @@ sudo apt-get install gitlab-ce
 * 配置服务：sudo gitlab-ctl reconfigure
 
 # gitlab汉化
-## 找到了10.1.1的汉化包：
+### 找到对应版本的汉化包（如本机安装了10.1.1，则在相应的分支下找到汉化包）：
 [https://gitlab.com/xhang/gitlab](https://gitlab.com/xhang/gitlab)
 ### 1.首先新建一个文件夹，克隆安装包：
 git clone https://gitlab.com/xhang/gitlab.git
